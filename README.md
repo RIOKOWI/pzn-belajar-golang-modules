@@ -103,6 +103,24 @@ contoh di file :
 - [go.mod](go.mod)
 - [go.sum](go.sum)
 
+---
 
+# Major Upgrade
+## Major Upgrade
+
+- Major upgrade biasanya terjadi dikarenakan ada perubahan pada isi kode program kita, sehingga membuatnya tidak backward compatible
+- Sebaiknya hal ini sebisa mungkin dihindari
+- Namun jika tidak bisa dihindari, strategy terbaik adalah merubah nama module
+```bash
+PS C:\Users\owi\pzn-belajar-golang-modules> go get github.com/RIOKOWI/go-say-hello/v2
+go: downloading github.com/RIOKOWI/go-say-hello/v2 v2.0.0
+go: added github.com/RIOKOWI/go-say-hello/v2 v2.0.0
+```
+
+contoh di file :
+- [https://github.com/RIOKOWI/go-say-hello](https://github.com/RIOKOWI/go-say-hello)
+- [go.mod](go.mod)
+- [go.sum](go.sum)
+- [main.go](main.go)
 
 ---
