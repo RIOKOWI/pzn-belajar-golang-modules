@@ -63,3 +63,12 @@ contoh di :
 - [https://github.com/RIOKOWI/go-say-hello](https://github.com/RIOKOWI/go-say-hello)
 
 ---
+
+# Menambah Dependency
+## Menambah Dependency
+
+```
+go get nama-module
+```
+
+
