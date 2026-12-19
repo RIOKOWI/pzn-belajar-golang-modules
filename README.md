@@ -67,8 +67,14 @@ contoh di :
 # Menambah Dependency
 ## Menambah Dependency
 
-```
+```bash
 go get nama-module
+go get github.com/RIOKOWI/go-say-hello      
 ```
 
+contoh di file :
+- [go.mod](go.mod)
+- [go.sum](go.sum)
+
+---
 
