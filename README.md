@@ -45,3 +45,21 @@
 
 ---
 
+# Membuat Module
+## Membuat Module
+- Untuk membuat module baru, kita bisa menggunakan perintah : 
+```bash
+go mod init nama-module
+```
+- Go-Lang akan secara otomatis membuat file go.mod yang berisikan informasi nama module dan juga versi Go-Lang yang kita gunakan
+
+
+## Rilis Module
+- Go-Lang terintegrasi baik dengan Git
+- Untuk merilis module, kita hanya perlu membuat Tag di Git
+
+
+contoh di :
+- [https://github.com/RIOKOWI/go-say-hello](https://github.com/RIOKOWI/go-say-hello)
+
+---
