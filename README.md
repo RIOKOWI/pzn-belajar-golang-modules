@@ -75,6 +75,7 @@ go get github.com/RIOKOWI/go-say-hello
 contoh di file :
 - [go.mod](go.mod)
 - [go.sum](go.sum)
+- [main.go](main.go)
 
 ---
 
