@@ -79,3 +79,15 @@ contoh di file :
 
 ---
 
+# Upgrade Module
+## Upgrade Module
+
+- Untuk melakukan upgrade module, kita hanya cukup membuat tag baru di Git
+
+
+contoh di :
+- [https://github.com/RIOKOWI/go-say-hello](https://github.com/RIOKOWI/go-say-hello)
+
+---
+
+
